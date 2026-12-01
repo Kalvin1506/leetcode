@@ -10,9 +10,9 @@ class Solution {
         List<Integer> ar = new ArrayList<>();
         int val = res.get(s.charAt(0));
         for(int i :res.values()){
-            if(i!=val){
-                return false;
-            }
+           if(val!=i){
+            return false;
+           }
         }
         return result;
     }
