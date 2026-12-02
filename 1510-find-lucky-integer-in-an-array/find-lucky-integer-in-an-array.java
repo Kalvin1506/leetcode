@@ -6,7 +6,7 @@ class Solution {
             res.put(i,res.getOrDefault(i,0)+1);
         }
         for(int i : arr){
-            int temp = res.getOrDefault(i,0);
+            int temp = res.get(i);
             if(i==temp){
                 maxluck = Math.max(i,maxluck);
             }
